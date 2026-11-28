@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useRef } from 'react';
 import {
   Trophy, Flame, Heart, Shield, Sword, Zap, CheckCircle2, XCircle,
-  BookOpen, Target, Award, RotateCcw, ChevronRight, Lock, Unlock,
+  Award, RotateCcw, ChevronRight, Lock, Unlock,
   Volume2, VolumeX, Sparkles, AlertTriangle, BarChart3, User,
   Download, Upload, Play, SkipForward, Filter, Star, ArrowLeft,
-  Brain, Scale, Monitor, FileText, Calculator, Layers
+  Scale, Monitor, FileText, Calculator, Layers
 } from 'lucide-react';
 
 const BANCAS = [
@@ -28,7 +28,6 @@ const DISCIPLINAS = [
     nome: 'Língua Portuguesa',
     cor: 'from-indigo-500 to-violet-600',
     corTexto: 'text-indigo-400',
-    corBorda: 'border-indigo-500/30',
     icone: FileText,
     fases: [
       { id: 1, nivel: 'Fase 1 • Básico', titulo: 'Ortografia e Acentuação', assunto: 'Ortografia e Acentuação', bizu: 'Paroxítonas terminadas em ditongo crescente (ex.: história, série) levam acento. Não se acentuam mais ditongos abertos éi/ói em paroxítonas (ex.: ideia, heroico).' },
@@ -43,7 +42,6 @@ const DISCIPLINAS = [
     nome: 'Raciocínio Lógico',
     cor: 'from-emerald-500 to-teal-600',
     corTexto: 'text-emerald-400',
-    corBorda: 'border-emerald-500/30',
     icone: Calculator,
     fases: [
       { id: 1, nivel: 'Fase 1 • Básico', titulo: 'Proposições e Conectivos', assunto: 'Proposições e Conectivos', bizu: 'Na condicional (Se P, então Q), o único caso FALSO é Vera Fischer (V -> F = F). Em todos os outros casos, a condicional é verdadeira.' },
@@ -58,7 +56,6 @@ const DISCIPLINAS = [
     nome: 'Direito Constitucional',
     cor: 'from-amber-500 to-orange-600',
     corTexto: 'text-amber-400',
-    corBorda: 'border-amber-500/30',
     icone: Scale,
     fases: [
       { id: 1, nivel: 'Fase 1 • Básico', titulo: 'Princípios Fundamentais', assunto: 'Princípios Fundamentais', bizu: 'Fundamentos da República (Art. 1º): SO-CI-DI-VA-PLU (Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho, Pluralismo político).' },
@@ -73,7 +70,6 @@ const DISCIPLINAS = [
     nome: 'Direito Administrativo',
     cor: 'from-cyan-500 to-blue-600',
     corTexto: 'text-cyan-400',
-    corBorda: 'border-cyan-500/30',
     icone: Shield,
     fases: [
       { id: 1, nivel: 'Fase 1 • Básico', titulo: 'Regime Jurídico e Princípios', assunto: 'Princípios Administrativos', bizu: 'Supremacia do interesse público e indisponibilidade do interesse público são as duas pedras de toque do Direito Administrativo.' },
@@ -88,7 +84,6 @@ const DISCIPLINAS = [
     nome: 'Informática',
     cor: 'from-fuchsia-500 to-pink-600',
     corTexto: 'text-fuchsia-400',
-    corBorda: 'border-fuchsia-500/30',
     icone: Monitor,
     fases: [
       { id: 1, nivel: 'Fase 1 • Básico', titulo: 'Hardware e Sistemas Operacionais', assunto: 'Hardware e SO', bizu: 'Memória RAM é volátil (perde dados ao desligar); SSD/HD e ROM são não voláteis.' },
@@ -128,4 +123,4 @@ const QUESTOES = [
   { id: 'a1_1', disciplina: 'administrativo', fase: 1, banca: 'Fundatec', tipo: 'multipla', enunciado: 'O princípio que obriga o administrador público a atuar somente conforme o que a lei determina ou autoriza é o da:', alternativas: ['Moralidade.', 'Legalidade.', 'Eficiência.', 'Razoabilidade.'], correta: 1, comentario: 'Na Administração Pública, o princípio da legalidade estrita determina que só se pode fazer o que a lei autoriza.' },
   { id: 'a2_1', disciplina: 'administrativo', fase: 2, banca: 'FGV', tipo: 'multipla', enunciado: 'Quando a fiscalização sanitária interdita um restaurante irregular, manifesta-se o poder:', alternativas: ['Disciplinar.', 'Hierárquico.', 'De Polícia.', 'Regulamentar.'], correta: 2, comentario: 'O Poder de Polícia condiciona e restringe o exercício de direitos e atividades privadas em benefício da coletividade.' },
   { id: 'a3_1', disciplina: 'administrativo', fase: 3, banca: 'Cebraspe', tipo: 'certo_errado', enunciado: 'Julgue o item: A Administração pode anular seus próprios atos quando eivados de vícios que os tornam ilegais, e revogá-los por motivo de conveniência ou oportunidade.', alternativas: ['Certo', 'Errado'], correta: 0, comentario: 'Certo. Súmula 473 do STF: anulação decorre de ilegalidade; revogação decorre de mérito administrativo.' },
-  { id: 'a4_1', disciplina: 'administrativo', fase: 4, banca: 'FCC', tipo: 'multipla', enunciado: 'Na Lei nº 14.133/2021 (Nova Lei
+  { id: 'a4_1', disciplina: 'administrativo', fase: 4, banca: 'FCC', tipo: 'multipla', enunciado: 'Na Lei nº 14.133/2021 (Nova Lei de Licitações), NÃO constitui modalidade de licitação:', alternativas: ['Pregão.', 'Diálogo competitivo.', 'Tomada de preços.', 'Leilão.'], correta: 2, comentario: 'Tomada de preços e convite foram extintos pela L
