@@ -238,9 +238,8 @@ function IntroScreen({ onFinish }) {
 
       <button
         onClick={onFinish}
-                className="absolute top-6 right-6 z-20 flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold tracking-wider text-slate-300 transition"
+        className="absolute top-6 right-6 z-20 flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold tracking-wider text-slate-300 transition">
         PULAR INTRO <SkipForward className="w-3.5 h-3.5" />
-      
       </button>
 
       <div className="relative z-10 flex flex-col items-center text-center px-6 max-w-lg">
